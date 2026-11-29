@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Lexis AI, tu asistente inteligente personal.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Lexis AI</title>
+</head>
+<body>
+  <header>
+    <div class="brand"><div class="logo">L</div><div><strong>LEXIS AI</strong><small>Tu asistente inteligente</small></div></div>
+    <button id="settingsBtn" class="gear" aria-label="Configuración">⚙</button>
+  </header>
+  <main>
+    <section id="welcome" class="welcome"><div class="orb">✦</div><h1>Hola, soy Lexis.</h1><p>¿Qué te gustaría descubrir hoy?</p></section>
+    <section id="messages" class="messages" aria-live="polite"></section>
+  </main>
+  <form id="chatForm" class="composer">
+    <textarea id="prompt" rows="1" placeholder="Escribe a Lexis…" required></textarea>
+    <button id="sendBtn" type="submit" aria-label="Enviar">➤</button>
+  </form>
+  <dialog id="settings">
+    <form method="dialog" id="settingsForm">
+      <h2>Configurar Lexis</h2>
+      <label>URL HTTPS de tu servidor
+        <input id="serverUrl" type="url" placeholder="https://tu-servidor.example">
+      </label>
+      <label>Personalidad
+        <textarea id="personality" rows="4">Eres Lexis, una IA clara, curiosa, amable y creativa. Adapta tu tono al usuario, sé honesta y explica con claridad.</textarea>
+      </label>
+      <label>Memoria editable
+        <textarea id="memory" rows="3" placeholder="Preferencias o datos que quieras que Lexis tenga presentes"></textarea>
+      </label>
+      <div class="actions"><button value="cancel" class="secondary">Cancelar</button><button id="saveSettings" value="default">Guardar</button></div>
+      <p class="hint">La memoria se guarda en este dispositivo. No escribas contraseñas ni datos sensibles.</p>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
