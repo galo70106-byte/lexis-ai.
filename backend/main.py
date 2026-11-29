@@ -7,7 +7,7 @@ from openai import OpenAI
 
 app = FastAPI(title="Lexis AI API")
 
-En producción cambia "*" por el dominio exacto donde publiques la PWA.
+# En producción cambia "*" por el dominio exacto donde publiques la PWA.
 
 app.add_middleware(CORSMiddleware, allow_origins=[""], allow_methods=["POST","GET"], allow_headers=[""])
 
